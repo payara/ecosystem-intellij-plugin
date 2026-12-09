@@ -1,3 +1,7 @@
+> [!Important]
+> The Payara IntelliJ Ultimate Plugin source code is now unified with the IntelliJ Ultimate Plugin source code in the [ecosystem-intellij-ultimate-plugin](https://github.com/payara/ecosystem-intellij-ultimate-plugin) repository. This repository is no longer actively maintained.
+
+
 # Payara IntelliJ Community Tools for IntelliJ IDEA Community Edition
 
 [![License](https://img.shields.io/badge/License-EPL%202.0-red.svg)](http://www.eclipse.org/legal/epl-2.0)
